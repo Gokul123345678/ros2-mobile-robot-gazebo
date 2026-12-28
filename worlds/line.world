@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="line">
+    <scene><ambient>0.7 0.7 0.7 1</ambient><background>0.7 0.8 0.9 1</background><shadows>false</shadows></scene>
+    <physics type="ode"><max_step_size>0.002</max_step_size><real_time_update_rate>500</real_time_update_rate></physics>
+    <gui><camera name="user"><pose>-5 -5 7 0 0.8 0.785</pose></camera></gui>
+    <light type="directional" name="sun">
+      <pose>0 0 10 0 0 0</pose><diffuse>0.6 0.6 0.6 1</diffuse><specular>0.1 0.1 0.1 1</specular>
+      <direction>-0.3 0.2 -1</direction><cast_shadows>false</cast_shadows>
+    </light>
+    <model name="floor">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry>
+          <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface></collision>
+        <visual name="v"><geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry><material><ambient>0.92 0.92 0.92 1</ambient><diffuse>0.92 0.92 0.92 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="track">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+      <link name="link">
+        <visual name="t0_v"><pose>-1.375 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t1_v"><pose>-1.125 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t2_v"><pose>-0.875 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t3_v"><pose>-0.625 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t4_v"><pose>-0.375 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t5_v"><pose>-0.125 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t6_v"><pose>0.125 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t7_v"><pose>0.375 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t8_v"><pose>0.625 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t9_v"><pose>0.875 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t10_v"><pose>1.125 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t11_v"><pose>1.375 -1.2 0.002 0 0 0</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t12_v"><pose>1.578 -1.195 0.002 0 0 0.06545</pose><geometry><box><size>0.1769675101523436 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t13_v"><pose>1.734 -1.174 0.002 0 0 0.1963</pose><geometry><box><size>0.17696751015234305 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t14_v"><pose>1.885 -1.134 0.002 0 0 0.3272</pose><geometry><box><size>0.17696751015234344 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t15_v"><pose>2.03 -1.074 0.002 0 0 0.4581</pose><geometry><box><size>0.17696751015234297 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t16_v"><pose>2.165 -0.9956 0.002 0 0 0.589</pose><geometry><box><size>0.17696751015234372 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t17_v"><pose>2.29 -0.9003 0.002 0 0 0.7199</pose><geometry><box><size>0.1769675101523435 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t18_v"><pose>2.4 -0.7895 0.002 0 0 0.8508</pose><geometry><box><size>0.1769675101523432 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t19_v"><pose>2.496 -0.6653 0.002 0 0 0.9817</pose><geometry><box><size>0.17696751015234322 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t20_v"><pose>2.574 -0.5296 0.002 0 0 1.113</pose><geometry><box><size>0.1769675101523436 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t21_v"><pose>2.634 -0.3849 0.002 0 0 1.244</pose><geometry><box><size>0.17696751015234335 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t22_v"><pose>2.674 -0.2336 0.002 0 0 1.374</pose><geometry><box><size>0.17696751015234313 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t23_v"><pose>2.695 -0.07832 0.002 0 0 1.505</pose><geometry><box><size>0.17696751015234344 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t24_v"><pose>2.695 0.07832 0.002 0 0 1.636</pose><geometry><box><size>0.17696751015234344 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t25_v"><pose>2.674 0.2336 0.002 0 0 1.767</pose><geometry><box><size>0.17696751015234313 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t26_v"><pose>2.634 0.3849 0.002 0 0 1.898</pose><geometry><box><size>0.1769675101523431 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t27_v"><pose>2.574 0.5296 0.002 0 0 2.029</pose><geometry><box><size>0.17696751015234347 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t28_v"><pose>2.496 0.6653 0.002 0 0 2.16</pose><geometry><box><size>0.17696751015234397 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t29_v"><pose>2.4 0.7895 0.002 0 0 2.291</pose><geometry><box><size>0.1769675101523428 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t30_v"><pose>2.29 0.9003 0.002 0 0 2.422</pose><geometry><box><size>0.17696751015234335 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t31_v"><pose>2.165 0.9956 0.002 0 0 2.553</pose><geometry><box><size>0.17696751015234385 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t32_v"><pose>2.03 1.074 0.002 0 0 2.683</pose><geometry><box><size>0.17696751015234297 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t33_v"><pose>1.885 1.134 0.002 0 0 2.814</pose><geometry><box><size>0.17696751015234313 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t34_v"><pose>1.734 1.174 0.002 0 0 2.945</pose><geometry><box><size>0.17696751015234308 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t35_v"><pose>1.578 1.195 0.002 0 0 3.076</pose><geometry><box><size>0.17696751015234383 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t36_v"><pose>1.375 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t37_v"><pose>1.125 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t38_v"><pose>0.875 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t39_v"><pose>0.625 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t40_v"><pose>0.375 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t41_v"><pose>0.125 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t42_v"><pose>-0.125 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t43_v"><pose>-0.375 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t44_v"><pose>-0.625 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t45_v"><pose>-0.875 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t46_v"><pose>-1.125 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t47_v"><pose>-1.375 1.2 0.002 0 0 3.142</pose><geometry><box><size>0.27 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t48_v"><pose>-1.578 1.195 0.002 0 0 -3.076</pose><geometry><box><size>0.17696751015234338 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t49_v"><pose>-1.734 1.174 0.002 0 0 -2.945</pose><geometry><box><size>0.17696751015234305 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t50_v"><pose>-1.885 1.134 0.002 0 0 -2.814</pose><geometry><box><size>0.17696751015234344 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t51_v"><pose>-2.03 1.074 0.002 0 0 -2.683</pose><geometry><box><size>0.17696751015234316 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t52_v"><pose>-2.165 0.9956 0.002 0 0 -2.553</pose><geometry><box><size>0.17696751015234372 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t53_v"><pose>-2.29 0.9003 0.002 0 0 -2.422</pose><geometry><box><size>0.1769675101523434 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t54_v"><pose>-2.4 0.7895 0.002 0 0 -2.291</pose><geometry><box><size>0.1769675101523428 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t55_v"><pose>-2.496 0.6653 0.002 0 0 -2.16</pose><geometry><box><size>0.17696751015234327 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t56_v"><pose>-2.574 0.5296 0.002 0 0 -2.029</pose><geometry><box><size>0.17696751015234385 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t57_v"><pose>-2.634 0.3849 0.002 0 0 -1.898</pose><geometry><box><size>0.17696751015234366 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t58_v"><pose>-2.674 0.2336 0.002 0 0 -1.767</pose><geometry><box><size>0.17696751015234308 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t59_v"><pose>-2.695 0.07832 0.002 0 0 -1.636</pose><geometry><box><size>0.1769675101523432 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t60_v"><pose>-2.695 -0.07832 0.002 0 0 -1.505</pose><geometry><box><size>0.17696751015234313 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t61_v"><pose>-2.674 -0.2336 0.002 0 0 -1.374</pose><geometry><box><size>0.17696751015234322 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t62_v"><pose>-2.634 -0.3849 0.002 0 0 -1.244</pose><geometry><box><size>0.17696751015234313 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t63_v"><pose>-2.574 -0.5296 0.002 0 0 -1.113</pose><geometry><box><size>0.17696751015234372 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t64_v"><pose>-2.496 -0.6653 0.002 0 0 -0.9817</pose><geometry><box><size>0.17696751015234372 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t65_v"><pose>-2.4 -0.7895 0.002 0 0 -0.8508</pose><geometry><box><size>0.1769675101523432 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t66_v"><pose>-2.29 -0.9003 0.002 0 0 -0.7199</pose><geometry><box><size>0.17696751015234294 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t67_v"><pose>-2.165 -0.9956 0.002 0 0 -0.589</pose><geometry><box><size>0.17696751015234427 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t68_v"><pose>-2.03 -1.074 0.002 0 0 -0.4581</pose><geometry><box><size>0.17696751015234216 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t69_v"><pose>-1.885 -1.134 0.002 0 0 -0.3272</pose><geometry><box><size>0.1769675101523444 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t70_v"><pose>-1.734 -1.174 0.002 0 0 -0.1963</pose><geometry><box><size>0.17696751015234194 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <visual name="t71_v"><pose>-1.578 -1.195 0.002 0 0 -0.06545</pose><geometry><box><size>0.1769675101523445 0.05 0.002</size></box></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+      </link>
+    </model>
+  </world>
+</sdf>
